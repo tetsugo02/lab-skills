@@ -12,9 +12,15 @@ TERMS = {
     "ファインチューニング": "fine-tuning", "エピソード": "episode", "エポック": "epoch", "シード": "seed",
     "グリッパ": "gripper", "テレオペ": "teleoperation", "オフライン": "offline", "データセット": "dataset",
     "ポリシー": "policy（または方策）", "アテンション": "attention", "トランスフォーマ": "transformer",
+    "ロボット": "robot", "カメラ": "camera", "センサ": "sensor", "データ": "data", "データベース": "database",
+    "モデル": "model", "世界モデル": "world model", "タスク": "task", "デモ": "demo", "パラメータ": "parameter",
+    "ネットワーク": "network", "アルゴリズム": "algorithm", "シミュレーション": "simulation", "シミュレータ": "simulator",
+    "ベンチマーク": "benchmark", "ステップ": "step", "フレーム": "frame", "サンプル": "sample", "ノイズ": "noise",
+    "ラベル": "label", "クラス": "class", "クラスタ": "cluster", "レイヤ": "layer", "スコア": "score",
+    "モータ": "motor", "コントローラ": "controller", "アクチュエータ": "actuator", "アーム": "arm",
     "ディフュージョン": "diffusion", "レイテント": "latent", "バッチ": "batch", "チェックポイント": "checkpoint",
     "リカバリ": "recovery", "フレームワーク": "framework", "パイプライン": "pipeline", "サーベイ": "survey",
-    "ワールドモデル": "世界モデル", "デモンストレーション": "demonstration", "ハイパーパラメータ": "hyperparameter",
+    "ワールドモデル": "world model", "デモンストレーション": "demonstration", "ハイパーパラメータ": "hyperparameter",
 }
 WORDY = {
     r"ことができ|ことが可能": "「〜できる」にする", r"を行[いうっわ]": "「〜する」にする",
