@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research Progress Report"
+  short_description: "前提を忘れた読み手にも伝わる研究の進捗報告を作る"
+  default_prompt: "この期間の研究の進捗報告を作って"
+policy:
+  allow_implicit_invocation: true

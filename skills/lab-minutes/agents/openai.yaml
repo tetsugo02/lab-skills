@@ -1,0 +1,6 @@
+interface:
+  display_name: "Lab Minutes"
+  short_description: "研究の打ち合わせの文字起こしやメモから議事録を作る"
+  default_prompt: "この文字起こしを議事録にして"
+policy:
+  allow_implicit_invocation: true
