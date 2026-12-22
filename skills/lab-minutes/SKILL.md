@@ -2,7 +2,7 @@
 name: lab-minutes
 description: 研究室のゼミ・定例・共同研究ミーティング・個別面談の文字起こしやメモから，決定・TODOS・未決・議論の要点を分けた議事録を作り，Markdown か Notion に出力する．「議事録作って」「議事録まとめて」「ゼミの記録」「ミーティングのまとめ」「文字起こしを整理して」「宿題を拾って」「先生に言われたことをまとめて」のように，研究の打ち合わせの記録を頼まれたら，「スキルを使って」と言われなくても使う．Use when asked for minutes or notes of a lab meeting, seminar or advisor meeting in Japanese. 発表する側の資料は research-progress-report を使う．サーバ運用など研究以外の会議や，チケットの起票には使わない．
 license: MIT
-compatibility: SKILL.md を読める agent ならどれでも動く．表記の点検は Python 3.9 以上，Notion への出力は Notion MCP が要る（任意）．
+compatibility: SKILL.md を読める agent ならどれでも動く．表記の点検は Python 3.9 以上，録音処理は ffmpeg や gdrive，Notion への出力は Notion MCP が要る（いずれも任意）．
 ---
 
 # lab-minutes
@@ -19,7 +19,7 @@ compatibility: SKILL.md を読める agent ならどれでも動く．表記の�
 
 先に `references/config.md` を読み，利用者の設定ファイルがあれば使う．
 
-文字起こし，メモ，録音のリンク，当日の報告資料のうち，あるものを使う．録音しかなく，書き起こす手段がなければ，文字起こしを頼む．
+文字起こし，メモ，録音ファイル，当日の報告資料のうち，あるものを使う．録音ファイルの検出・Google Drive への upload・文字起こしは `references/audio.md` に従う．
 
 会議名，日時，参加者は，材料とカレンダーや報告ページから埋める．分からなければ `【要確認】` とする．
 
@@ -83,6 +83,6 @@ compatibility: SKILL.md を読める agent ならどれでも動く．表記の�
 
 ### 7. 出力する
 
-Markdown か Notion に出す．指定がなければ Markdown で作り，Notion にも出すかを最後に聞く．Notion へは `references/notion.md` に従い，書き込む先と全文を見せて了承を取ってから書く．
+Markdown か Notion に出す．指定がなければ設定（`出力先`）に従い，設定もなければ Markdown で作って Notion にも出すかを最後に聞く．Notion への手順は `references/notion.md` に従う．
 
 最後に依頼者へ，`【要確認】` の一覧，決定か助言か迷った発言，外した話題を短く伝える．
